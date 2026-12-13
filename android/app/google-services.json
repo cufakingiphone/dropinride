@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "734884582666",
+    "firebase_url": "https://dropin-ride-default-rtdb.firebaseio.com",
+    "project_id": "dropin-ride",
+    "storage_bucket": "dropin-ride.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:734884582666:android:684d3842b672e78d2356f3",
+        "android_client_info": {
+          "package_name": "com.dropin.ride"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "734884582666-nu23cg6lknkicbfio6cf9c4sri3e4j4e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dropin.ride",
+            "certificate_hash": "4d5cad3414480a86e4383b413f6ebdb6cc5112ea"
+          }
+        },
+        {
+          "client_id": "734884582666-0e1b2ep52re6d4our2c9jvabb4fbomko.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRDLDyrFSzpUnHgFteS8H_ky0nbRGNiU0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "734884582666-0e1b2ep52re6d4our2c9jvabb4fbomko.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "734884582666-6prukda3mmvm950tje4ql5cq39crrc71.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dropin.ride"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
